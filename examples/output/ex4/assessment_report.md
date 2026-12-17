@@ -1,6 +1,6 @@
 # TCS-56 alignment: Example 4 - MSc Medical Physics
 
-Level: Master. Input: University (course list). Generated 2026-11-20.
+Level: Master. Input: University (course list). Generated 2026-12-17.
 
 ## Summary
 
