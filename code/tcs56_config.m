@@ -89,8 +89,11 @@ cfg.tracks = struct( ...
        'Nuclear Industrial Chemistry','Industrial Safety'}} });
 
 % Programmes whose elective status cannot be rebuilt from the course list
-% (elective pool not marked in Appendix A). Reported K, P and E are used.
-cfg.useReportedCredit = {'B.6'};
+% (elective pool not marked in Appendix A). For a programme named here the
+% reported K, P and E are used, and the 15-item credit (Eq. 3) is reported
+% as a range: reported P (lower) to all courses listed under the 15 items
+% (upper). No programme needs this in the current Appendix A.
+cfg.useReportedCredit = {};
 
 % Bound on AchPM% from un-itemised elective slots (Section 2.1)
 cfg.achBound = struct('sec', {'B.2','A.6','A.7','B.7'}, ...
@@ -100,10 +103,10 @@ cfg.achBound = struct('sec', {'B.2','A.6','A.7','B.7'}, ...
 % Notional hours per credit (Section 2.1). Malaysia: 40 h per CU (MQF).
 cfg.hoursPerCU = 40;
 cfg.creditSystem = struct( ...
-  'prefix', {'UCL', 'U. Wollongong'}, ...
+  'prefix', {'University X', 'University Y'}, ...
   'name',   {'UK credit', 'Australian credit point'}, ...
-  'hoursLow',  {10, 24}, ...      % UK 10 h/credit; UOW 12 h/wk per 6 cp x 12 wk
-  'hoursHigh', {10, 26});         % UOW x 13 wk
+  'hoursLow',  {10, 24}, ...      % UK 10 h/credit; Univ. Y 12 h/wk per 6 cp x 12 wk
+  'hoursHigh', {10, 26});         % Univ. Y x 13 wk
 cfg.cuPerYear   = 30;    % 120 CU / 4 years
 cfg.benchmarkCU = 60;    % two-year-equivalent physics/mathematics load
 
@@ -116,13 +119,14 @@ cfg.category = struct( ...
          'Comparator','Comparator','Clinical/allied','Clinical/allied','Clinical/allied','Master','Master'});
 
 %% ------------------------------------- manuscript values for checking
-% Table 4 (v16): Phys+Math CU-equivalent and Ded/Split/PoB/NC counts.
-% CU for comparators is the converted value (lower bound for UOW).
+% Table 4: Phys+Math CU-equivalent (Eq. 3) and Ded/Split/PoB/NC counts.
+% CU for comparators is the converted value (lower value of the range for
+% University Y).
 cfg.manuscriptTable4 = struct( ...
- 'sec',  {'C.3','C.1','C.2','B.1','B.3','A.3','B.5','B.2','A.1','A.4','B.4','A.2','A.5','B.7','A.7','A.6','B.6'}, ...
- 'cu',   {2, 14, 15, 37, 41, 42, 44, 48, 57, 57, 59, 60, 63, 50, 54, 63.75, 67.5}, ...
- 'dspn', {[1 0 0 14],[1 5 0 9],[0 7 0 8],[6 2 7 0],[7 6 2 0],[4 10 1 0],[10 1 4 0],[9 3 3 0], ...
-          [1 12 2 0],[9 5 1 0],[7 2 6 0],[8 4 3 0],[5 6 4 0],[8 3 4 0],[8 4 3 0],[3 10 2 0],[3 11 1 0]});
+ 'sec',  {'C.3','C.2','C.1','A.4','B.1','B.5','A.3','A.1','B.3','B.4','A.2','B.2','A.5','B.7','B.6','A.7','A.6'}, ...
+ 'cu',   {2, 15, 22, 41, 47, 47, 48, 54, 54, 55, 60, 60, 66, 50.4, 52.5, 54, 67.5}, ...
+ 'dspn', {[1 0 0 14],[0 7 0 8],[1 5 0 9],[9 5 1 0],[6 2 7 0],[10 1 4 0],[4 10 1 0],[1 12 2 0], ...
+          [7 6 2 0],[7 2 6 0],[8 4 3 0],[9 3 3 0],[5 6 4 0],[8 3 4 0],[3 11 1 0],[8 4 3 0],[3 10 2 0]});
 
 %% ------------------------------------------ self-assessment (tcs56_assess)
 % Content keywords, used to read course synopses and topic names. Matching
@@ -164,8 +168,12 @@ cfg.titleStopWords = {'introduction','intro','to','of','and','in','the','for','f
     'v','vi','1','2','3','4','with','course','module','a','an','on','topics','topic'};
 % Title words that block a title-keyword match (item number, words):
 % e.g. 'Quantum Mechanics' must not count as Classical Mechanics.
-cfg.titleExclusions = struct('item', {9, 27}, 'words', {{'quantum','statistical','fluid'}, ...
-    {'physics practical','physics laborator','physics lab '}});
+cfg.titleExclusions = struct('item', {9, 27, 7, 6, 5, 13}, 'words', {{'quantum','statistical','fluid'}, ...
+    {'physics practical','physics laborator','physics lab '}, ...
+    {'nuclear medicine'}, ...        % clinical modality, not atomic/nuclear physics
+    {'magnetic resonance'}, ...      % imaging modality, not electricity and magnetism
+    {'computed tomography'}, ...     % imaging modality, not computational physics
+    {'photography'}});               % not signal processing
 % Appendix A route: keep an item only if at least this share of the
 % programmes listing the same course title map it to that item.
 cfg.kbMinShare = 0.5;

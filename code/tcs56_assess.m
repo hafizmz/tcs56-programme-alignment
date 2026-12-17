@@ -27,6 +27,13 @@ function A = tcs56_assess(input, varargin)
 %   only, or an exact Appendix A title match; Low = title keyword only or a
 %   similar (not identical) Appendix A title.
 %
+%   60 CU benchmark (Eq. 3 of the manuscript): every compulsory course
+%   mapped to one of the 15 items is counted, and, for an item that no
+%   compulsory course covers, the mapped elective with the most credits.
+%   Any other elective is reinforcing: it does not change the coverage
+%   level of the item and is not counted in the benchmark; it still counts
+%   in AchPM% (Eq. 2).
+%
 %   Name-Value options
 %     'Programme'         programme name for the report     ('Programme')
 %     'Level'             'Bachelor' (default) or 'Master'
@@ -94,6 +101,42 @@ for c = 1:nC
 end
 C = [mapped{:}];
 
+% ------------------------------------------- reinforcing course-item links
+% Rule of the manuscript (Section 2.1, Eq. 3). A compulsory course mapped to
+% an item always counts. An elective counts for an item only when no
+% compulsory course covers that item, and then one elective is enough: the
+% one with the most credits (the first listed if equal). Every other
+% elective link is 'reinforcing': it does not change the coverage level of
+% the item, and a course whose physics/maths links are all reinforcing is
+% not counted in the 60 CU benchmark (it still counts in E of AchPM%, Eq. 2).
+isEl = strcmp({C.type}, 'Elective');
+coreCov = false(1, nI);
+for c = 1:nC
+    C(c).rein = false(1, numel(C(c).idx));
+    if ~isEl(c), coreCov(C(c).idx) = true; end
+end
+if hasType
+    for c = find(isEl), C(c).rein = true(1, numel(C(c).idx)); end
+    chosen = false(1, nC);
+    for j = find(~coreCov)
+        cand = find(isEl & arrayfun(@(x) any(x.idx == j), C));
+        if isempty(cand), continue; end
+        pick = cand(chosen(cand));
+        if isempty(pick)
+            x = [C(cand).cu]; x(isnan(x)) = 0;
+            [~, b] = max(x); pick = cand(b); chosen(pick) = true;
+        else
+            pick = pick(1);
+        end
+        C(pick).rein(C(pick).idx == j) = false;
+    end
+    for c = find(isEl)
+        if ~isempty(C(c).idx) && all(C(c).rein)
+            C(c).remark = strtrim([C(c).remark ' Reinforces item(s) already covered by another course; not counted in the 60 CU benchmark.']);
+        end
+    end
+end
+
 % ------------------------------------------------------------ item table
 cov = repmat({'Not covered'}, nI, 1); conf = repmat({''}, nI, 1);
 names = repmat({''}, nI, 1); cuItem = zeros(nI,1); eo = false(nI,1); rmk = repmat({''}, nI, 1);
@@ -111,7 +154,9 @@ for j = 1:nI
         end
         continue
     end
-    K = C(hit);
+    prim = arrayfun(@(x) any(x.idx == j & ~x.rein), C);
+    Rf = C(hit & ~prim);            % elective courses that reinforce the item
+    K = C(prim);
     names{j} = strjoin(arrayfun(@(x) sprintf('%s (%s)', x.name, x.conf{x.idx == j}), K, ...
                        'UniformOutput', false), '; ');
     x = [K.cu]; x(isnan(x)) = 0; cuItem(j) = sum(x);
@@ -138,6 +183,7 @@ for j = 1:nI
     if eo(j), r{end+1} = 'Reached only through electives: a graduate may not have taken it.'; end %#ok<AGROW>
     if strcmp(conf{j}, 'Low'), r{end+1} = 'Inferred from a course title only; confirm against the syllabus.'; end %#ok<AGROW>
     if strcmp(cov{j}, 'Part of broader'), r{end+1} = 'Covered inside a broader course; depth is not guaranteed.'; end %#ok<AGROW>
+    if ~isempty(Rf), r{end+1} = sprintf('Reinforced by elective course(s): %s.', strjoin({Rf.name}, '; ')); end %#ok<AGROW>
     rmk{j} = strjoin(r, ' ');
 end
 
@@ -153,7 +199,7 @@ m.lowConfidenceItems = sum(strcmp(conf(scope), 'Low'));
 cu = [C.cu] * opt.CreditFactor; cuz = cu; cuz(isnan(cuz)) = 0;
 elec = strcmp({C.type}, 'Elective');
 isPhys = arrayfun(@(x) x.isPhys, C);
-inMP   = arrayfun(@(x) any(x.idx <= nP), C);
+inMP   = arrayfun(@(x) any(x.idx <= nP & ~x.rein), C);   % reinforcing electives excluded
 m.ListTotal = ternary(hasCU, sum(cuz), NaN);
 m.C = opt.CreditRequirement * opt.CreditFactor;
 if isnan(m.C) && hasCU, m.C = m.ListTotal; end
@@ -252,6 +298,12 @@ end
 cv{end+1} = ['Coverage levels (Dedicated, Split, Part of broader) follow Appendix A where an identical course ' ...
     'title exists there; otherwise they are inferred from the number of courses and items involved.'];
 cv{end+1} = 'Numerical Methods and Computational Physics/Programming are one merged item, as in the manuscript.';
+nRein = sum(arrayfun(@(x) any(x.idx <= nP) && ~any(x.idx <= nP & ~x.rein), C));
+if nRein > 0
+    cv{end+1} = sprintf(['%d elective course(s) map only to physics/mathematics items that another course already covers. ' ...
+        'They are treated as reinforcing (Eq. 3 of the manuscript): they count towards AchPM%% but not towards the 60 CU benchmark, ' ...
+        'and they do not change the coverage level of the item.'], nRein);
+end
 nLow = sum(strcmp([C.conf], 'Low'));
 if nLow > 0
     cv{end+1} = sprintf('%d course-to-item mapping(s) are Low confidence (title only or a similar, not identical, Appendix A title); check them first.', nLow);

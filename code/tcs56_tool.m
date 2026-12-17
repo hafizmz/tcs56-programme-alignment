@@ -1,9 +1,9 @@
 function R = tcs56_tool(mdFile, varargin)
 %TCS56_TOOL  Course-list extraction, TCS-56 metrics and gap analysis.
 %
-%   R = tcs56_tool(mdFile) reads Appendix A of the manuscript "Medical
-%   Physics Education in Malaysia: A Critical Analysis against the IAEA
-%   TCS-56 Curriculum Standard" (pandoc markdown export, v14 layout) and:
+%   R = tcs56_tool(mdFile) reads Appendix A of the manuscript "Auditing
+%   Medical Physics Education against IAEA TCS-56: A Course-Level Framework
+%   and Open-Source Tool" (pandoc markdown export, v14 layout) and:
 %
 %     1. extracts every programme's course list into a table (course name,
 %        credit units, core / elective, TCS-56 item, coverage level);
@@ -179,14 +179,20 @@ for n = 1:numel(lines)
         lab = lower(regexprep(tk{1}, '\*', ''));
         val = num(tk{2});
         f = summaryField(lab);
-        if ~isempty(f), P(cur).reported.(f) = val; end
+        if strcmp(f, 'Bench')          % a single value or a range 'low-high'
+            v2 = str2double(regexp(regexprep(tk{2}, '[\*%,]', ''), '\d+\.?\d*', 'match'));
+            if ~isempty(v2), P(cur).reported.Bench = [v2(1) v2(end)]; end
+        elseif ~isempty(f)
+            P(cur).reported.(f) = val;
+        end
     end
 end
 end
 
 function f = summaryField(lab)
 f = '';
-if     ~isempty(strfind(lab, 'corepm%')),                    f = 'CorePM';
+if     ~isempty(strfind(lab, '15-item benchmark')),          f = 'Bench';
+elseif ~isempty(strfind(lab, 'corepm%')),                    f = 'CorePM';
 elseif ~isempty(strfind(lab, 'achpm%')),                     f = 'AchPM';
 elseif ~isempty(strfind(lab, 'total credit units required')),f = 'C';
 elseif ~isempty(strfind(lab, 'compulsory credit units that are physics')), f = 'P';
@@ -201,7 +207,7 @@ end
 
 function p = emptyProgramme()
 rep = struct('C',NaN,'K',NaN,'P',NaN,'Budget',NaN,'Etrack',NaN,'Egen',NaN, ...
-             'Ecap',NaN,'CorePM',NaN,'AchPM',NaN,'ListTotal',NaN);
+             'Ecap',NaN,'CorePM',NaN,'AchPM',NaN,'ListTotal',NaN,'Bench',[NaN NaN]);
 rows = struct('group',{},'item',{},'coverage',{},'no',{},'rawTitle',{},'cu',{});
 p = struct('sec','','name','','institution','','degree','','notes','', ...
            'rows',rows,'reported',rep,'courses',[],'mapping',[],'topics',[], ...
@@ -344,9 +350,30 @@ m.physCovered = ternary(strcmp(p.level,'Master'), NaN, cfg.nPhys - m.physDSPN(4)
 m.profCovered = cfg.nProf - m.profDSPN(4);
 m.physElecOnly = sum(elecOnly(1:cfg.nPhys));
 
-% ---- 15-item CU benchmark (distinct courses in the Mathematics & Physics group)
-m.physCU = sum(cu(inMP));
+% ---- 15-item CU benchmark (Eq. 3 of the manuscript)
+% Counted: every compulsory course mapped to at least one of the 15 items,
+% and, for an item that no compulsory course covers, the mapped elective
+% course with the most credits (the first listed if equal). Each course is
+% counted once. Other electives reinforce an item and are not counted.
+isPM = arrayfun(@(c) any(c.idx <= cfg.nPhys), C);
+cnt  = isPM & ~elec;
+coreCov = false(1, cfg.nPhys);
+for c = find(cnt), coreCov(C(c).idx(C(c).idx <= cfg.nPhys)) = true; end
+for j = find(~coreCov)
+    cand = find(elec & arrayfun(@(c) any(c.idx == j), C));
+    if isempty(cand) || any(cnt(cand)), continue; end
+    [~, b] = max(cu(cand)); cnt(cand(b)) = true;
+end
+m.physCU = sum(cu(cnt));
 m.physCUeq = m.physCU * p.cuFactor;          % [low high] in Malaysian CU
+if any(strcmp(cfg.useReportedCredit, p.sec))
+    % Elective status is not marked in the course list, so Eq. 3 cannot be
+    % applied in full and a range is reported. Lower value: the reported
+    % compulsory physics/mathematics credit (P). Upper value: all courses
+    % listed under the 15 items.
+    m.physCU   = sum(cu(inMP));
+    m.physCUeq = sort([p.reported.P * p.cuFactor(1), m.physCU * p.cuFactor(2)]);
+end
 m.yearsEq  = m.physCUeq / cfg.cuPerYear;
 if strcmp(p.level, 'Master')
     m.benchmark = 'n/a';
@@ -622,6 +649,11 @@ for i = 1:numel(P)
     v = chk(v, sec, 'AchPM%', rnd(m.AchPM,1), r.AchPM, 0.05);
     v = chk(v, sec, 'Phys/maths items covered', m.physCovered, p.reportedPhys, 0);
     v = chk(v, sec, 'Prof/clinical items covered', m.profCovered, p.reportedProf, 0);
+    if ~any(isnan(r.Bench))        % 15-item credit stated in Appendix A, own credit units
+        own = m.physCUeq ./ P(i).cuFactor;
+        v = chk(v, sec, 'Appendix A 15-item credit, Eq. 3 (low)',  rnd(own(1),2), r.Bench(1), 0);
+        v = chk(v, sec, 'Appendix A 15-item credit, Eq. 3 (high)', rnd(own(2),2), r.Bench(2), 0);
+    end
     k = find(strcmp({cfg.manuscriptTable4.sec}, sec));
     if ~isempty(k)
         t4 = cfg.manuscriptTable4(k);
@@ -742,7 +774,7 @@ text(ax, cfg.benchmarkCU + 0.5, numel(B)+0.75, '60 CU (2 years)', 'FontSize', 8)
 set(ax, 'YTick', 1:numel(B), 'YTickLabel', {B.label}, 'TickLabelInterpreter', 'none', 'FontSize', 8, 'YLim', [0.4 numel(B)+1], ...
     'XLim', [0 80], 'Box', 'off');
 xlabel(ax, 'CU (Malaysian CU-equivalent) of distinct courses mapped to the 15 items');
-title(ax, 'Physics/mathematics credit load vs 60 CU benchmark (dark = meets; line = UOW conversion range)', ...
+title(ax, 'Physics/mathematics credit load vs 60 CU benchmark (dark = meets; line = range)', ...
     'FontSize', 9, 'FontWeight', 'normal');
 F.benchmark = fullfile(outDir, 'Fig_B_CU_benchmark.png');
 print(f2, F.benchmark, '-dpng', '-r200'); close(f2);
@@ -934,8 +966,7 @@ end
 function s = shortLabel(p)
 inst = p.institution;
 inst = regexprep(inst, '^University ([A-H])$', 'Univ $1');
-inst = regexprep(inst, '^UCL \(UK\)$', 'UCL');
-inst = regexprep(inst, '^U\. Wollongong \(Aus\.\)$', 'UOW');
+inst = regexprep(inst, '^University ([XY]) \((UK|Aus\.)\)$', 'Univ $1');
 deg = p.degree;
 deg = regexprep(deg, '^Bachelor degree in ', 'BSc ');
 deg = regexprep(deg, '^Master degree in ', 'MSc ');
