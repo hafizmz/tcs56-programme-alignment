@@ -4,15 +4,15 @@ These six example course lists show how `tcs56_assess` reports on one programme.
 
 | Ex. | Who / programme | Input | Options | Phys/maths items | Prof/clinical items | CorePM% | AchPM% | CU on the 15 items | Gaps |
 |---|---|---|---|---|---|---|---|---|---|
-| ex1 | University: BSc Physics | CU, type, synopsis | C = 120 | 15/15 | 3/12 | 37.5% | 50.0% | 57.0 CU (1.90 years) - Below 60 CU | 0 High, 3 Medium |
-| ex2 | University: BSc Industrial Physics | CU, type, titles only | C = 124; compared with B.3 | 14/15 | 1/12 | 32.3% | 41.9% | 47.0 CU (1.57 years) - Below 60 CU | 1 High, 2 Medium |
+| ex1 | University: BSc Physics | CU, type, synopsis | C = 120 | 15/15 | 3/12 | 37.5% | 50.0% | 45.0 CU (1.50 years) - Below 60 CU | 0 High, 3 Medium |
+| ex2 | University: BSc Industrial Physics | CU, type, titles only | C = 124; compared with B.3 | 14/15 | 1/12 | 32.3% | 41.9% | 38.0 CU (1.27 years) - Below 60 CU | 2 High, 1 Medium |
 | ex3 | University: BSc Medical Imaging & Radiotherapy | CU, type, synopsis | C = 130 | 0/15 | 10/12 | 3.8% | 3.8% | 0.0 CU (0.00 years) - Below 60 CU | 16 High, 2 Medium |
 | ex4 | University: MSc Medical Physics (master's level) | CU, type, synopsis | C = 40; compared with D.1 | -/15 | 12/12 | - | - | - | 0 High, 0 Medium |
-| ex5 | University: BSc Physics with Medical Physics (UK) | UK credits, type, synopsis | C = 360 UK credits, factor 0.25; compared with B.6 | 15/15 | 8/12 | 45.8% | 58.3% | 52.5 CU (1.75 years) - Below 60 CU | 0 High, 4 Medium |
+| ex5 | University: BSc Physics with Medical Physics (UK) | UK credits, type, synopsis | C = 360 UK credits, factor 0.25; compared with B.6 | 15/15 | 8/12 | 45.8% | 58.3% | 41.2 CU (1.38 years) - Below 60 CU | 1 High, 3 Medium |
 | ex6 | Student: topic list | Topic names only | - | 9/15 | 3/12 | - | - | - | 6 High, 0 Medium |
 
 ## What each example demonstrates
-1. **Full course list, physics degree.** Synopses give High-confidence mappings. The result shows a programme that covers all 15 items but sits 3 CU below the 60 CU benchmark, with Radiation Physics offered only as an elective.
+1. **Full course list, physics degree.** Synopses give High-confidence mappings. The result shows a programme that covers all 15 items but sits 15 CU below the 60 CU benchmark, with Radiation Physics offered only as an elective. Four elective courses reinforce items that compulsory courses already cover; they are named in the item remarks and are not counted in the benchmark.
 2. **Titles only.** Without synopses, mappings rest on titles and on matching course titles in Appendix A, so confidence is at most Medium and a caveat is added. Comparing with B.3 shows item-by-item agreement with the appendix classification.
 3. **Clinical (allied health) degree.** The programme has strong professional/clinical exposure but almost no physics/mathematics prerequisites, so most of the 15 items appear as High gaps. This is the physics-light pattern of Section 3.4. "Physics for Radiographers" is kept as general physics: its title alone suggested Diagnostic Radiology, but the synopsis does not support that, and the report says so.
 4. **Master's level.** The programme is assessed against the 12 professional/clinical items only; the physics prerequisites are not assessed at this level.
