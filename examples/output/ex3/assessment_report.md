@@ -1,6 +1,6 @@
 # TCS-56 alignment: Example 3 - BSc Medical Imaging and Radiotherapy
 
-Level: Bachelor. Input: University (course list). Generated 2026-11-20.
+Level: Bachelor. Input: University (course list). Generated 2026-12-17.
 
 ## Summary
 
