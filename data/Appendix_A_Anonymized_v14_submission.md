@@ -1,8 +1,10 @@
 **Appendix A: Course catalogue by programme**
 
-Institution codes (University A to University H) match those used in the main manuscript.
+Institution codes (University A to University H for the Malaysian institutions, and University X and University Y for the United Kingdom and Australian comparators) match those used in the main manuscript.
 
 Course marks: \* elective; † university course; ‡ major course; no mark = core course.
+
+15-item credit: the credit units counted towards the 60 CU benchmark of the main manuscript (Eq. 3). Every compulsory course (core, major or university course) mapped to at least one of the 15 physics and mathematics items is counted once, whichever coverage label it carries. An elective course is counted only for an item that no compulsory course covers, and then one elective per item, i.e. the one with the most credits (the first listed if equal). The value is given in the credit-unit summary of each bachelor’s programme, in the institution’s own credit units, and any elective counted is named in the programme note.
 
 **Summary of all programmes**
 
@@ -13,15 +15,15 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
 
   A.2   University B: Bachelor degree in Physics   124   120   70.8%   15/15   2/12
 
-  A.3   University C: Bachelor degree in Physics   148   123   49.6%   15/15   3/12
+  A.3   University C: Bachelor degree in Physics   151   123   52.0%   15/15   3/12
 
   A.4   University D: Bachelor degree in Physics   158   124   58.9%   15/15   5/12
 
   A.5   University G: Bachelor degree in Physics   156   123   58.5%   15/15   2/12
 
-  A.6   UCL (UK): BSc Physics   375   360   95.8%   15/15   1/12
+  A.6   University X (UK): BSc Physics   360   360   95.8%   15/15   1/12
 
-  A.7   U. Wollongong (Aus.): BSc Physics   144   144   91.7%   15/15   3/12
+  A.7   University Y (Aus.): BSc Physics   144   144   91.7%   15/15   3/12
 
   B.1   University E: Bachelor degree in Applied Physics   164   134   61.9%   15/15   3/12
 
@@ -33,9 +35,9 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
 
   B.5   University B: Bachelor degree in Medical Physics   123   123   49.6%   15/15   8/12
 
-  B.6   UCL (UK): BSc Physics with Medical Physics   600   360   83.3%   15/15   5/12
+  B.6   University X (UK): BSc Physics with Medical Physics   585   360   83.3%   15/15   5/12
 
-  B.7   U. Wollongong (Aus.): B. Medical & Radiation Physics (within BSc)   144   144   79.2%   15/15   5/12
+  B.7   University Y (Aus.): B. Medical & Radiation Physics (within BSc)   144   144   79.2%   15/15   5/12
 
   C.1   University C: Bachelor degree in Nuclear Science   135   120   25.8%   6/15   5/12
 
@@ -147,6 +149,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   38
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **46.7%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **74.8%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   54
   --------------------------------------------------------------------------
 
 ***A.2 University B: Bachelor degree in Physics***
@@ -203,6 +206,8 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   32   Industrial Training\*   9   ---   ---
   33   University (bundled compulsory courses)†   18   ---   ---
 
+*Note: for the 15-item benchmark (Eq. 3), two elective courses were counted because no compulsory course covers the item: Computational Approach in Physics Learning (4 CU, Numerical Methods / Computational Physics & Computer Programming) and Atomic and Nuclear Physics (4 CU, Atomic Physics/Nuclear Physics).*
+
 ***Credit-unit summary***
 
   Total credit units required to graduate   120
@@ -213,6 +218,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   21
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **53.3%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **70.8%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   60
 
 ***A.3 University C: Bachelor degree in Physics***
 
@@ -240,7 +246,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   20   Mechanics   2   Classical Mechanics   Split
   21   Solid State Physics I   2   Solid State Physics   Split
   22   Solid State Physics II   2   Solid State Physics   Split
-  23   Modern Physics   n.c.   Modern Physics and Relativity   Dedicated
+  23   Modern Physics   3   Modern Physics and Relativity   Dedicated
   24   Statistical Physics   2   Thermodynamics / Statistical Physics   Split
   25   Thermodynamics   2   Thermodynamics / Statistical Physics   Split
   26   Electronics I   2   Signal Processing   Split
@@ -288,7 +294,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   53   Astronomy\*   2   General Physics and Mathematics   Reinforced
   54   Astrophysics\*   2   General Physics and Mathematics   Reinforced
   55   Compulsory Faculty Course†   5   ---   ---
-  56   Citra -- Compulsory Component†   10   ---   ---
+  56   Citra – Compulsory Component†   10   ---   ---
   57   Effective Communication†   1   ---   ---
   58   Industrial Safety   2   ---   ---
   59   Industrial Training   12   ---   ---
@@ -302,16 +308,19 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   67   Technopreneurship†   3   ---   ---
   68   Digital Marketing†   3   ---   ---
 
+*Note: for the 15-item benchmark (Eq. 3), one elective course was counted because no compulsory course covers the item: Atomic Physics (2 CU, Atomic Physics/Nuclear Physics).*
+
 ***Credit-unit summary***
 
   Total credit units required to graduate   123
   Credit units that are compulsory (Core)   116
-  Compulsory credit units that are physics or mathematics   54
+  Compulsory credit units that are physics or mathematics   57
   Elective credit units available (total minus compulsory)   7
   Physics/mathematics credit units available in the general (non-track) elective pool   33
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   7
-  **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **43.9%**
-  **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **49.6%**
+  **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **46.3%**
+  **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **52.0%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   48
 
 ***A.4 University D: Bachelor degree in Physics***
 
@@ -378,10 +387,11 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Credit units that are compulsory (Core)   100
   Compulsory credit units that are physics or mathematics   49
   Elective credit units available (total minus compulsory)   24
-  Physics/mathematics credit units available in the general (non-track) elective pool   52
+  Physics/mathematics credit units available in the general (non-track) elective pool   49
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   24
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **39.5%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **58.9%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   41
 
 ***A.5 University G: Bachelor degree in Physics***
 
@@ -468,8 +478,9 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   6
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **53.7%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **58.5%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   66
 
-***A.6 UCL (UK): BSc Physics***
+***A.6 University X (UK): BSc Physics***
 
   ***TCS56 Mathematics & Physics***
 
@@ -522,9 +533,9 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   30   Year 3 optional module I (1 of 10 listed options, e.g. Physical Cosmology, Experimental Physics, Lasers and Modern Optics)   15   General Physics and Mathematics   Reinforced
   31   Year 3 optional module II (1 of 10 listed options, e.g. Physical Cosmology, Experimental Physics, Lasers and Modern Optics)   15   General Physics and Mathematics   Reinforced
   32   Year 3 optional module III (1 of 10 listed options, e.g. Physical Cosmology, Experimental Physics, Lasers and Modern Optics)   15   General Physics and Mathematics   Reinforced
-  33   Developing Effective Communication 1   15   ---   ---
+  33   Developing Effective Communication 1   0   ---   ---
 
-*Note: credits are UK credits. The optional-module slots are not itemised; AchPM% assumes they are filled with physics or mathematics modules and is an upper bound. Developing Effective Communication 1 is entered at 15 credits, although the UCL module catalogue lists it at 0 credits, so the course list total is 375.*
+*Note: credits are UK credits. The optional-module slots are not itemised; AchPM% assumes they are filled with physics or mathematics modules and is an upper bound. Developing Effective Communication 1 carries 0 credits.*
 
 ***Credit-unit summary***
 
@@ -536,8 +547,9 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   60
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **79.2%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **95.8%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   270
 
-***A.7 U. Wollongong (Aus.): BSc Physics***
+***A.7 University Y (Aus.): BSc Physics***
 
   ***TCS56 Mathematics & Physics***
 
@@ -597,6 +609,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   24
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **75.0%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **91.7%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   90
 
 ***B.1 University E: Bachelor degree in Applied Physics***
 
@@ -687,6 +700,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   30
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **39.6%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **61.9%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   47
 
 ***B.2 University F: Bachelor degree in Applied Physics***
 
@@ -768,6 +782,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   0
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **55.2%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **55.2%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   60
 
 ***B.3 University H: Bachelor degree in Industrial Physics***
 
@@ -866,6 +881,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   29
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **51.6%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **75.0%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   54
 
 ***B.4 University D: Bachelor degree in Instrumentation Physics***
 
@@ -922,16 +938,19 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   36   University/general requirement courses (bundled)†   34   ---   ---
   37   Industrial Training   8   ---   ---
 
+*Note: for the 15-item benchmark (Eq. 3), two elective courses were counted because no compulsory course covers the item: Solid State Physics (3 CU, Solid State Physics) and Thermodynamics (3 CU, Thermodynamics / Statistical Physics).*
+
 ***Credit-unit summary***
 
   Total credit units required to graduate   124
   Credit units that are compulsory (Core)   101
   Compulsory credit units that are physics or mathematics   53
   Elective credit units available (total minus compulsory)   23
-  Physics/mathematics credit units available in the general (non-track) elective pool   32
+  Physics/mathematics credit units available in the general (non-track) elective pool   29
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   23
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **42.7%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **61.3%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   55
 
 ***B.5 University B: Bachelor degree in Medical Physics***
 
@@ -980,6 +999,8 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   31   University course (bundled compulsory courses)†   18   ---   ---
   32   Industrial Training\*   12   ---   ---
 
+*Note: for the 15-item benchmark (Eq. 3), two elective courses were counted because no compulsory course covers the item: Linear Algebra and Vector Analysis (3 CU, Applied Linear Algebra) and Computational Approach in Physics Learning (4 CU, Numerical Methods / Computational Physics & Computer Programming).*
+
 ***Credit-unit summary***
 
   Total credit units required to graduate   123
@@ -990,8 +1011,9 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   15
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **37.4%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **49.6%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   47
 
-***B.6 UCL (UK): BSc Physics with Medical Physics***
+***B.6 University X (UK): BSc Physics with Medical Physics***
 
   ***TCS56 Mathematics & Physics***
 
@@ -1008,23 +1030,23 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   11   Mathematical Methods II   15   Differential Equations   Split
   12   Mathematical Methods III   15   Differential Equations   Split
   13   Practical Physics and Computing for Medical Physics 1   15   Numerical Methods / Computational Physics & Computer Programming   Split
-  14   Computing in Medicine   15   Numerical Methods / Computational Physics & Computer Programming   Split
+  14   Computing in Medicine\*   15   Numerical Methods / Computational Physics & Computer Programming   Split
   15   Electricity and Magnetism   15   Electricity and Magnetism   Split
-  16   Electromagnetic Theory   15   Electricity and Magnetism   Split
+  16   Electromagnetic Theory\*   15   Electricity and Magnetism   Split
   17   Atomic and Molecular Physics   15   Atomic Physics/Nuclear Physics   Split
-  18   Nuclear and Particle Physics   15   Atomic Physics/Nuclear Physics   Split
+  18   Nuclear and Particle Physics\*   15   Atomic Physics/Nuclear Physics   Split
   19   Quantum Physics   15   Quantum Mechanics   Split
-  20   Quantum Mechanics   15   Quantum Mechanics   Split
+  20   Quantum Mechanics\*   15   Quantum Mechanics   Split
   21   Classical Mechanics   15   Classical Mechanics   Dedicated
-  22   Solid State Physics   15   Solid State Physics   Dedicated
+  22   Solid State Physics\*   15   Solid State Physics   Dedicated
   23   Quantum Physics   15   Modern Physics and Relativity   Split
-  24   Quantum Mechanics   15   Modern Physics and Relativity   Split
+  24   Quantum Mechanics\*   15   Modern Physics and Relativity   Split
   25   Thermal Physics and the Properties of Matter   15   Thermodynamics / Statistical Physics   Split
   26   Statistical Physics of Matter   15   Thermodynamics / Statistical Physics   Split
-  27   Medical Electronics and Neural Engineering   15   Signal Processing   Dedicated
+  27   Medical Electronics and Neural Engineering\*   15   Signal Processing   Dedicated
   28   Thermal Physics and the Properties of Matter   15   Physics of Fluids and Gases   Part of broader
   29   Waves, Optics and Acoustics   15   Optics   Split
-  30   MRI and Biomedical Optics   15   Optics   Split
+  30   MRI and Biomedical Optics\*   15   Optics   Split
 
   ***TCS56 Professional/Clinical***
 
@@ -1036,32 +1058,32 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   32   Research Project in Medical Physics and Biomedical Engineering   30   Research Methodology   Dedicated
   33   Introduction to Medical Imaging   15   Medical Imaging Fundamentals   Dedicated
   ---   ---   ---   Radiation Dosimetry   ---
-  34   Treatment with Ionising Radiation   15   Physics of Radiation Oncology   Dedicated
+  34   Treatment with Ionising Radiation\*   15   Physics of Radiation Oncology   Dedicated
   ---   ---   ---   Physics of Nuclear Medicine   ---
-  35   Biomedical Ultrasound   15   Physics of Diagnostic and Interventional Radiology   Split
-  36   MRI and Biomedical Optics   15   Physics of Diagnostic and Interventional Radiology   Split
-  37   Medical Imaging with Ionising Radiation   15   Physics of Diagnostic and Interventional Radiology   Split
+  35   Biomedical Ultrasound\*   15   Physics of Diagnostic and Interventional Radiology   Split
+  36   MRI and Biomedical Optics\*   15   Physics of Diagnostic and Interventional Radiology   Split
+  37   Medical Imaging with Ionising Radiation\*   15   Physics of Diagnostic and Interventional Radiology   Split
   ---   ---   ---   Practical Sessions   ---
 
   ***Other courses***
 
-  38   Practical Machine Learning for Physicists   15   Numerical Methods / Computational Physics & Computer Programming   Reinforced
+  38   Practical Machine Learning for Physicists\*   15   Numerical Methods / Computational Physics & Computer Programming   Reinforced
   39   Atoms, Stars and the Universe   15   Atomic Physics/Nuclear Physics   Reinforced
-  40   Theory of Dynamical Systems   15   Classical Mechanics   Reinforced
-  41   Materials and Energy Materials   15   Solid State Physics   Reinforced
-  42   Physical Cosmology   15   Modern Physics and Relativity   Reinforced
-  43   Physiological Monitoring   15   Signal Processing   Reinforced
-  44   Lasers and Modern Optics   15   Optics   Reinforced
+  40   Theory of Dynamical Systems\*   15   Classical Mechanics   Reinforced
+  41   Materials and Energy Materials\*   15   Solid State Physics   Reinforced
+  42   Physical Cosmology\*   15   Modern Physics and Relativity   Reinforced
+  43   Physiological Monitoring\*   15   Signal Processing   Reinforced
+  44   Lasers and Modern Optics\*   15   Optics   Reinforced
   45   Practical Physics 2A   15   General Physics and Mathematics   Reinforced
   46   Introduction to Biophysics   15   General Physics and Mathematics   Reinforced
-  47   Molecular Biophysics   15   General Physics and Mathematics   Reinforced
-  48   Physics of the Earth   15   General Physics and Mathematics   Reinforced
-  49   Developing Effective Communication 1   15   ---   ---
-  50   Applications of Biomedical Engineering   15   ---   ---
-  51   Physics Education   15   ---   ---
-  52   Climate and Energy   15   ---   ---
+  47   Molecular Biophysics\*   15   General Physics and Mathematics   Reinforced
+  48   Physics of the Earth\*   15   General Physics and Mathematics   Reinforced
+  49   Developing Effective Communication 1   0   ---   ---
+  50   Applications of Biomedical Engineering\*   15   ---   ---
+  51   Physics Education\*   15   ---   ---
+  52   Climate and Energy\*   15   ---   ---
 
-*Note: credits are UK credits. The course list includes the full Year 3 optional pool (21 modules of 15 credits), from which a student takes 90 credits. Developing Effective Communication 1 is entered at 15 credits, although the UCL module catalogue lists it at 0 credits.*
+*Note: credits are UK credits. All Year 1 and Year 2 modules are compulsory. The course list includes the full Year 3 optional pool (21 modules of 15 credits, marked *), from which a student takes 90 credits. Developing Effective Communication 1 carries 0 credits. For the 15-item benchmark (Eq. 3), two elective courses were counted because no compulsory course covers the item: Solid State Physics (15 credits, Solid State Physics) and Medical Electronics and Neural Engineering (15 credits, Signal Processing).*
 
 ***Credit-unit summary***
 
@@ -1073,8 +1095,9 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   90
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **58.3%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **83.3%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   210
 
-***B.7 U. Wollongong (Aus.): B. Medical & Radiation Physics (within BSc)***
+***B.7 University Y (Aus.): B. Medical & Radiation Physics (within BSc)***
 
   ***TCS56 Mathematics & Physics***
 
@@ -1132,6 +1155,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   24
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **62.5%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **79.2%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   84
 
 ***C.1 University C: Bachelor degree in Nuclear Science***
 
@@ -1192,8 +1216,8 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   31   Non-Destructive Testing I\*   2   General Physics and Mathematics   Reinforced
   32   Radiation Chemistry‡   2   Radiobiology   Reinforced
   33   Compulsory Faculty Course†   10   ---   ---
-  34   Citra -- Compulsory Component†   10   ---   ---
-  35   Citra -- External/Co-curricular Component†   20   ---   ---
+  34   Citra – Compulsory Component†   10   ---   ---
+  35   Citra – External/Co-curricular Component†   20   ---   ---
   36   General Chemistry I‡   3   ---   ---
   37   Processing Laboratory‡   2   ---   ---
   38   Radiochemical Analysis Laboratory‡   2   ---   ---
@@ -1206,7 +1230,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   45   Nuclear Law\*   3   ---   ---
   46   Industrial Training‡   12   ---   ---
 
-*Note: the programme has two elective tracks and a student takes one. Academic: Advanced Nuclear Physics, Introduction to Thermal Hydraulics, Radiation Safety Management, Nuclear Techniques in Medicine, High Energy Physics, Energy Generation and Development, Nuclear Law. Industry: Radiation Safety Management, Nuclear Techniques in Medicine, Nuclear Technology in Industry, Non-Destructive Testing I, Product Innovation, Materials Quality Control, Nuclear Industrial Chemistry, Industrial Safety. AchPM% counts the track with more physics and mathematics credit (Academic).*
+*Note: the programme has two elective tracks and a student takes one. Academic: Advanced Nuclear Physics, Introduction to Thermal Hydraulics, Radiation Safety Management, Nuclear Techniques in Medicine, High Energy Physics, Energy Generation and Development, Nuclear Law. Industry: Radiation Safety Management, Nuclear Techniques in Medicine, Nuclear Technology in Industry, Non-Destructive Testing I, Product Innovation, Materials Quality Control, Nuclear Industrial Chemistry, Industrial Safety. AchPM% counts the track with more physics and mathematics credit (Academic). For the 15-item benchmark (Eq. 3), one elective course was counted because no compulsory course covers the item: Introduction to Thermal Hydraulics (2 CU, Physics of Fluids and Gases). This elective belongs to the Academic track.*
 
 ***Credit-unit summary***
 
@@ -1218,6 +1242,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   8
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **19.2%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **25.8%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   22
 
 ***C.2 University B: Bachelor degree in Medical Radiation***
 
@@ -1305,6 +1330,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   0
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **11.0%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **11.0%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   15
 
 ***C.3 University C: Bachelor degree in Diagnostic Imaging and Radiotherapy***
 
@@ -1390,6 +1416,8 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   56   Basic Entrepreneurship and Innovation Course†   2   ---   ---
   57   Extra-Faculty Citra Course†   1   ---   ---
 
+*Note: for the 15-item benchmark (Eq. 3), one elective course was counted because no compulsory course covers the item: Introduction to MATLAB Programming (2 CU, Numerical Methods / Computational Physics & Computer Programming).*
+
 ***Credit-unit summary***
 
   Total credit units required to graduate   156
@@ -1400,6 +1428,7 @@ Course marks: \* elective; † university course; ‡ major course; no mark = co
   Most of the elective credit that could be physics/mathematics (capped by the elective budget available)   2
   **Core Physics+Maths % (CorePM%) --- share of total credit that is physics/mathematics among compulsory courses**   **1.9%**
   **Achievable Physics+Maths % (AchPM%) --- the most that share could reach by also choosing physics/mathematics electives**   **3.2%**
+  Credit units counted towards the 15-item benchmark (main manuscript, Eq. 3)   2
 
 ***D.1 University A: Master degree in Medical Physics***
 
